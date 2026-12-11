@@ -1,0 +1,10 @@
+{
+    "max_words": 20000,
+    "max_len": 128,
+    "num_classes": 3,
+    "classes": [
+        "Negative",
+        "Neutral",
+        "Positive"
+    ]
+}
